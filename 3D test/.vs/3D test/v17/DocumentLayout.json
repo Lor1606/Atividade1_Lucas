@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\Aluno\\Desktop\\3D test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB53ED75-CFC0-EAB0-49A2-86CBA4EBEA4A}|Assembly-CSharp.csproj|d:\\users\\aluno\\desktop\\3d test\\assets\\controle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB53ED75-CFC0-EAB0-49A2-86CBA4EBEA4A}|Assembly-CSharp.csproj|solutionrelative:assets\\controle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB53ED75-CFC0-EAB0-49A2-86CBA4EBEA4A}|Assembly-CSharp.csproj|D:\\Users\\Aluno\\Desktop\\3D test\\assets\\chuva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB53ED75-CFC0-EAB0-49A2-86CBA4EBEA4A}|Assembly-CSharp.csproj|solutionrelative:assets\\chuva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Chuva.cs",
+              "DocumentMoniker": "D:\\Users\\Aluno\\Desktop\\3D test\\Assets\\Chuva.cs",
+              "RelativeDocumentMoniker": "Assets\\Chuva.cs",
+              "ToolTip": "D:\\Users\\Aluno\\Desktop\\3D test\\Assets\\Chuva.cs",
+              "RelativeToolTip": "Assets\\Chuva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T13:35:47.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Controle.cs",
+              "DocumentMoniker": "D:\\Users\\Aluno\\Desktop\\3D test\\Assets\\Controle.cs",
+              "RelativeDocumentMoniker": "Assets\\Controle.cs",
+              "ToolTip": "D:\\Users\\Aluno\\Desktop\\3D test\\Assets\\Controle.cs",
+              "RelativeToolTip": "Assets\\Controle.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAnwBYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T12:34:40.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
